@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.npm-cache
+.preview
+.env*
+*.log
+*.tsbuildinfo
+docs
+tests
+
+.mosso-local

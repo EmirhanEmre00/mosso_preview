@@ -1,0 +1,12 @@
+.next
+node_modules
+.npm-cache
+.preview
+public
+package-lock.json
+lib/data/catalog.json
+next-env.d.ts
+playwright-report
+test-results
+
+.mosso-local
