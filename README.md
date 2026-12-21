@@ -20,8 +20,6 @@ Mağaza: http://127.0.0.1:3000 — Dersler: http://127.0.0.1:3000/ogrenme
 
 `npm run dev` açıkken dosya değişiklikleri tarayıcıya yansır. Terminali kapatmak sunucuyu durdurur.
 
-Yönetim paneli ve PostgreSQL verisiyle çalıştırmak için `npm run office`: [docs/yonetim.md](docs/yonetim.md).
-
 ## Doğrulama
 
 ```powershell
@@ -74,7 +72,7 @@ Docker Desktop açıkken `docker compose up --build` ile http://127.0.0.1:3001 �
 
 ## GitHub akışı
 
-1. Yönetim paneli için `git switch admin-panel` ile mevcut dala geç. Yeni bir çalışma için `git switch -c degisiklik-adi` ile dal aç.
+1. Yeni bir çalışma için `git switch -c degisiklik-adi` ile dal aç.
 2. Dosyayı değiştir, `git diff` ile incele.
 3. Test ve build çalıştır.
 4. İlgili dosyaları ekle ve açıklayıcı commit oluştur.

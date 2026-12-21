@@ -85,10 +85,6 @@ jobs:
         run: npm run build
       - name: Mobile layout and shopping flow
         run: npm run test:browser
-      - name: Office build and order flow
-        run: |
-          npm run office:build
-          npm run test:office
       - name: Retain browser failure evidence
         if: failure()
         uses: actions/upload-artifact@v4
